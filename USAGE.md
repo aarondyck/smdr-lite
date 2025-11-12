@@ -1,10 +1,3 @@
-My apologies for the confusion. I understand now that you'd like to see the raw text of the markdown file without the file generation syntax.
-
-The content I've been providing inside the file blocks is the raw Markdown code itself. When the file is rendered in the editor, that's when you see the formatting.
-
-Here is the raw, unformatted Markdown code for the SMDR Collector Usage Guide:
-
-```
 # SMDR Collector Usage Guide
 
 ### Tool Overview
